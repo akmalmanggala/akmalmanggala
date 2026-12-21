@@ -26,8 +26,8 @@
     <!-- Right panel: Elevated Olive-Charcoal brand block -->
     <rect x="616" y="0" width="264" height="196" fill="#232820"/>
 
-    <!-- Crisp sage vertical split accent -->
-    <rect x="616" y="0" width="3" height="196" fill="#7A8B6E"/>
+    <!-- Subtle structural 1px hairline between panels -->
+    <rect x="616" y="0" width="1" height="196" fill="#F4F2ED" fill-opacity="0.12"/>
 
     <!-- Centered clean AM monogram lockup on right panel (no duplicate watermark) -->
     <g class="panel-mark">

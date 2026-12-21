@@ -1,8 +1,8 @@
 <a href="https://akmalmanggala.my.id">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Akmal Manggala Putra, Software Engineering, Universitas Gadjah Mada" src="./assets/header-light.svg" width="880" height="196" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-v2-light.svg" />
+    <img alt="Akmal Manggala Putra, Software Engineering, Universitas Gadjah Mada" src="./assets/header-v2-light.svg" width="880" height="196" />
   </picture>
 </a>
 
@@ -13,11 +13,13 @@
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://linkedin.com/in/akmal-manggala-putra">LinkedIn</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://instagram.com/akmalmanggala">Instagram</a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="mailto:akmalmanggala28@gmail.com">akmalmanggala28@gmail.com</a>
 </p>
 
 <p>
-  Undergraduate Software Engineering student (D4 TRPL) at Universitas Gadjah Mada. I build backend APIs, geospatial routing tools, computer vision inference services, and Android or Flutter apps, taking systems from schema and model training through testing and deployment.
+  Software Engineering (D4 TRPL) student at Universitas Gadjah Mada. I build backend APIs, geospatial routing tools, computer vision services, and Android/Flutter apps, covering architecture, model training, automated testing, and deployment.
 </p>
 
 <h3>Selected work</h3>
@@ -51,7 +53,7 @@
       <a href="https://github.com/akmalmanggala/Surya-Kencana-Application">
         <img src="./assets/work-sk-android.jpg" alt="PT Surya Kencana Gemilang Teknik Kotlin Android CMS app" width="420" height="236" />
       </a><br />
-      <strong><a href="https://github.com/akmalmanggala/Surya-Kencana-Application">Surya Kencana Suite</a></strong> · 2025<br />
+      <strong><a href="https://github.com/akmalmanggala/Surya-Kencana-Application">PT Surya Kencana Gemilang Teknik Suite</a></strong> · 2025<br />
       Native Kotlin Android CMS (10 modules, 32 Retrofit endpoints, 23 screens) backed by a Laravel 12 REST API (40 routes, Sanctum, Cloudflare R2 auto-WebP, L5-Swagger). <a href="https://github.com/akmalmanggala/backend-compro">API</a>
     </td>
   </tr>
@@ -62,7 +64,7 @@
   <a href="https://geosembada2026.vercel.app/login.html">GeoSembada 2026</a> (Sleman OPD evaluation matrix with Google Apps Script recap) and Web-Based Stock Opname System (Project Manager, sprint planning and QA delivery for an auto service workshop).
 </p>
 
-<h3>Honors &amp; certification</h3>
+<h3>Honors &amp; certificates</h3>
 
 <ul>
   <li>MAGMA API Hackathon 2026: 1st Honorable Mention out of 6 finalists (Badan Geologi, Kementerian ESDM, Tim Akatsuki)</li>
