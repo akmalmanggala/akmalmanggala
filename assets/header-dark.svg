@@ -1,0 +1,54 @@
+<svg width="880" height="196" viewBox="0 0 880 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Akmal Manggala Putra, Software Engineering, Universitas Gadjah Mada">
+  <style><![CDATA[
+    .panel-mark {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: settleMark 0.75s cubic-bezier(0.23, 1, 0.32, 1) 0.08s forwards;
+    }
+    @keyframes settleMark {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .panel-mark { animation: none; opacity: 1; transform: none; }
+    }
+  ]]></style>
+
+  <defs>
+    <clipPath id="outerDark">
+      <rect x="0" y="0" width="880" height="196" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerDark)">
+    <!-- Left panel: Deep Obsidian matte canvas -->
+    <rect x="0" y="0" width="616" height="196" fill="#141612"/>
+
+    <!-- Right panel: Elevated Olive-Charcoal brand block -->
+    <rect x="616" y="0" width="264" height="196" fill="#232820"/>
+
+    <!-- Crisp sage vertical split accent -->
+    <rect x="616" y="0" width="3" height="196" fill="#7A8B6E"/>
+
+    <!-- Centered clean AM monogram lockup on right panel (no duplicate watermark) -->
+    <g class="panel-mark">
+      <g transform="translate(719, 64) scale(1.48)">
+        <path d="M2 27L11 3L20 18.2L29 3L38 27H32.9L28.2 13.8L20 27L11.8 13.8L7.1 27H2Z" fill="#F4F2ED"/>
+        <path d="M9.6 27L12.8 19.6L17.2 27H9.6Z" fill="#8EA680"/>
+      </g>
+      <text x="749" y="132" text-anchor="middle" fill="#D5D2C9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">PORTFOLIO</text>
+    </g>
+
+    <!-- Left panel typographic hierarchy -->
+    <text x="40" y="42" fill="#A5AA9F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2">akmalmanggala.my.id</text>
+
+    <text x="40" y="100" fill="#F4F2ED" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="37" font-weight="700" letter-spacing="-1">Akmal Manggala Putra</text>
+    <text x="41" y="128" fill="#BDC2B7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Software Engineering · Universitas Gadjah Mada</text>
+
+    <rect x="40" y="150" width="536" height="1" fill="#2D3229"/>
+    <text x="40" y="174" fill="#A5AA9F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Backend APIs · AI/ML &amp; Computer Vision · Web &amp; Mobile</text>
+    <text x="576" y="174" text-anchor="end" fill="#9DA396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Yogyakarta, Indonesia</text>
+  </g>
+
+  <!-- Subtle translucent outer hairline frame -->
+  <rect x="0.5" y="0.5" width="879" height="195" rx="9.5" stroke="#F4F2ED" stroke-opacity="0.12" stroke-width="1"/>
+</svg>

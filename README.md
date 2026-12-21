@@ -1,8 +1,8 @@
 <a href="https://akmalmanggala.my.id">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg?v=2" />
-    <img alt="Akmal Manggala Putra, Software Engineering at Universitas Gadjah Mada" src="./assets/masthead-light.svg?v=2" width="880" height="204" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Akmal Manggala Putra, Software Engineering, Universitas Gadjah Mada" src="./assets/header-light.svg" width="880" height="196" />
   </picture>
 </a>
 
