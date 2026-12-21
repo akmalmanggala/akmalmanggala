@@ -1,0 +1,64 @@
+<svg width="880" height="204" viewBox="0 0 880 204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Akmal Manggala Putra, Software Engineering at Universitas Gadjah Mada">
+  <style><![CDATA[
+    .rule-top {
+      transform-origin: 0px 0px;
+      animation: drawRule 0.85s cubic-bezier(0.23, 1, 0.32, 1) both;
+    }
+    .contour {
+      stroke-dasharray: 1100;
+      stroke-dashoffset: 1100;
+      animation: drawContour 1.35s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    }
+    .c1 { animation-delay: 0.05s; }
+    .c2 { animation-delay: 0.14s; }
+    .c3 { animation-delay: 0.23s; }
+    .c4 { animation-delay: 0.32s; }
+    .c5 { animation-delay: 0.41s; }
+    .c6 { animation-delay: 0.50s; }
+    @keyframes drawRule {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes drawContour {
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rule-top, .contour { animation: none; stroke-dashoffset: 0; transform: none; }
+    }
+  ]]></style>
+
+  <!-- Flat matte Obsidian canvas (zero glow, zero dot grid) -->
+  <rect width="880" height="204" fill="#141612"/>
+
+  <!-- Bespoke Merapi/Yogyakarta topographic contour lines (cartographic motif for TAPAKGEO) -->
+  <g aria-hidden="true" transform="translate(560, -18)">
+    <path class="contour c1" d="M40 218 C18 168, 42 86, 118 52 C192 20, 294 34, 336 96 C370 146, 354 210, 318 232" stroke="#7A8B6E" stroke-opacity="0.24" stroke-width="1"/>
+    <path class="contour c2" d="M74 222 C54 176, 76 102, 138 72 C198 44, 276 58, 308 110 C334 152, 318 202, 286 226" stroke="#7A8B6E" stroke-opacity="0.32" stroke-width="1"/>
+    <path class="contour c3" d="M106 218 C92 178, 112 118, 158 92 C202 68, 258 82, 280 124 C298 158, 282 198, 254 216" stroke="#7A8B6E" stroke-opacity="0.42" stroke-width="1.05"/>
+    <path class="contour c4" d="M138 202 C128 168, 144 128, 178 110 C210 92, 244 106, 256 136 C268 166, 252 192, 224 202 C196 212, 150 220, 138 202 Z" stroke="#8FA182" stroke-opacity="0.54" stroke-width="1.15"/>
+    <path class="contour c5" d="M164 178 C156 154, 168 130, 192 122 C214 114, 232 128, 234 148 C236 170, 218 182, 198 184 C180 186, 170 192, 164 178 Z" stroke="#C8BFA8" stroke-opacity="0.58" stroke-width="1.2"/>
+    <path class="contour c6" d="M184 162 C180 148, 188 136, 200 134 C212 132, 218 142, 216 154 C214 166, 198 172, 188 166 Z" stroke="#C8BFA8" stroke-opacity="0.78" stroke-width="1.25"/>
+    <circle cx="201" cy="150" r="2.2" fill="#C8BFA8"/>
+    <text x="209" y="153" fill="#9DA396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.4">MERAPI · 2,930 m</text>
+  </g>
+
+  <!-- Crisp Architectural Hairline Rules -->
+  <rect class="rule-top" x="0" y="0" width="880" height="2.5" fill="#C8BFA8"/>
+  <rect x="36" y="160" width="808" height="1" fill="#2B2F28"/>
+  <rect x="0" y="203" width="880" height="1" fill="#2B2F28"/>
+
+  <!-- BrandLogo AM Monogram -->
+  <g transform="translate(36, 28) scale(0.72)">
+    <path d="M2 27L11 3L20 18.2L29 3L38 27H32.9L28.2 13.8L20 27L11.8 13.8L7.1 27H2Z" fill="#F4F2ED"/>
+    <path d="M9.6 27L12.8 19.6L17.2 27H9.6Z" fill="#7A8B6E"/>
+  </g>
+  <text x="76" y="42" fill="#9DA396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3">akmalmanggala.my.id</text>
+
+  <!-- Primary Editorial Name (Sentence/Title Case, strong hierarchy) -->
+  <text x="36" y="106" fill="#F4F2ED" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.1">Akmal Manggala Putra</text>
+  <text x="37" y="134" fill="#B4B9AE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Software Engineering (TRPL), Universitas Gadjah Mada</text>
+
+  <!-- Calm Bottom Metadata Row (No pills, no status dots, no counters) -->
+  <text x="36" y="185" fill="#9DA396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Backend APIs, Geospatial Systems, Computer Vision, Android &amp; Flutter</text>
+  <text x="844" y="185" text-anchor="end" fill="#9DA396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.4">Yogyakarta, ID · 7.7956° S, 110.3695° E</text>
+</svg>
