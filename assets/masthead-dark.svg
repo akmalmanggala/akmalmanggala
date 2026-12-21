@@ -7,14 +7,14 @@
     .contour {
       stroke-dasharray: 1100;
       stroke-dashoffset: 1100;
-      animation: drawContour 1.35s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+      animation: drawContour 1.3s cubic-bezier(0.23, 1, 0.32, 1) forwards;
     }
     .c1 { animation-delay: 0.05s; }
-    .c2 { animation-delay: 0.14s; }
-    .c3 { animation-delay: 0.23s; }
-    .c4 { animation-delay: 0.32s; }
-    .c5 { animation-delay: 0.41s; }
-    .c6 { animation-delay: 0.50s; }
+    .c2 { animation-delay: 0.13s; }
+    .c3 { animation-delay: 0.21s; }
+    .c4 { animation-delay: 0.29s; }
+    .c5 { animation-delay: 0.37s; }
+    .c6 { animation-delay: 0.45s; }
     @keyframes drawRule {
       from { transform: scaleX(0); }
       to { transform: scaleX(1); }
@@ -27,19 +27,29 @@
     }
   ]]></style>
 
+  <defs>
+    <clipPath id="topoClipDark">
+      <rect x="480" y="3" width="400" height="156"/>
+    </clipPath>
+  </defs>
+
   <!-- Flat matte Obsidian canvas (zero glow, zero dot grid) -->
   <rect width="880" height="204" fill="#141612"/>
 
-  <!-- Bespoke Merapi/Yogyakarta topographic contour lines (cartographic motif for TAPAKGEO) -->
-  <g aria-hidden="true" transform="translate(560, -18)">
-    <path class="contour c1" d="M40 218 C18 168, 42 86, 118 52 C192 20, 294 34, 336 96 C370 146, 354 210, 318 232" stroke="#7A8B6E" stroke-opacity="0.24" stroke-width="1"/>
-    <path class="contour c2" d="M74 222 C54 176, 76 102, 138 72 C198 44, 276 58, 308 110 C334 152, 318 202, 286 226" stroke="#7A8B6E" stroke-opacity="0.32" stroke-width="1"/>
-    <path class="contour c3" d="M106 218 C92 178, 112 118, 158 92 C202 68, 258 82, 280 124 C298 158, 282 198, 254 216" stroke="#7A8B6E" stroke-opacity="0.42" stroke-width="1.05"/>
-    <path class="contour c4" d="M138 202 C128 168, 144 128, 178 110 C210 92, 244 106, 256 136 C268 166, 252 192, 224 202 C196 212, 150 220, 138 202 Z" stroke="#8FA182" stroke-opacity="0.54" stroke-width="1.15"/>
-    <path class="contour c5" d="M164 178 C156 154, 168 130, 192 122 C214 114, 232 128, 234 148 C236 170, 218 182, 198 184 C180 186, 170 192, 164 178 Z" stroke="#C8BFA8" stroke-opacity="0.58" stroke-width="1.2"/>
-    <path class="contour c6" d="M184 162 C180 148, 188 136, 200 134 C212 132, 218 142, 216 154 C214 166, 198 172, 188 166 Z" stroke="#C8BFA8" stroke-opacity="0.78" stroke-width="1.25"/>
-    <circle cx="201" cy="150" r="2.2" fill="#C8BFA8"/>
-    <text x="209" y="153" fill="#9DA396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.4">MERAPI · 2,930 m</text>
+  <!-- Bespoke Merapi/Yogyakarta topographic contour lines, strictly clipped above hairline y=160 -->
+  <g aria-hidden="true" clip-path="url(#topoClipDark)">
+    <g transform="translate(550, -56)">
+      <path class="contour c1" d="M26 218 C8 166, 36 86, 118 52 C196 20, 298 34, 336 96 C368 148, 352 208, 314 232" stroke="#7A8B6E" stroke-opacity="0.20" stroke-width="1"/>
+      <path class="contour c2" d="M62 220 C44 174, 72 102, 138 72 C198 44, 276 58, 306 108 C332 150, 316 200, 282 224" stroke="#7A8B6E" stroke-opacity="0.26" stroke-width="1"/>
+      <path class="contour c3" d="M98 214 C86 176, 108 118, 158 92 C202 68, 256 82, 278 122 C296 154, 280 194, 250 212" stroke="#7A8B6E" stroke-opacity="0.33" stroke-width="1.05"/>
+      <path class="contour c4" d="M132 198 C124 166, 142 126, 176 108 C208 92, 242 106, 254 134 C266 164, 248 188, 220 198 C194 208, 146 214, 132 198 Z" stroke="#8FA182" stroke-opacity="0.39" stroke-width="1.1"/>
+      <path class="contour c5" d="M160 174 C154 152, 166 128, 190 120 C212 114, 228 126, 230 144 C232 164, 214 176, 194 178 C178 180, 166 186, 160 174 Z" stroke="#C8BFA8" stroke-opacity="0.42" stroke-width="1.1"/>
+      <path class="contour c6" d="M182 158 C178 144, 186 134, 198 132 C210 130, 214 140, 212 150 C210 160, 196 166, 186 162 Z" stroke="#C8BFA8" stroke-opacity="0.52" stroke-width="1.15"/>
+      <circle cx="198" cy="147" r="2.2" fill="#C8BFA8"/>
+    </g>
+    <!-- Clean cartographic label with solid matte knockout so zero lines cut through glyphs -->
+    <rect x="752" y="131" width="96" height="17" fill="#141612"/>
+    <text x="844" y="143" text-anchor="end" fill="#9DA396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.45">MERAPI · 2,930 m</text>
   </g>
 
   <!-- Crisp Architectural Hairline Rules -->
@@ -54,11 +64,11 @@
   </g>
   <text x="76" y="42" fill="#9DA396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3">akmalmanggala.my.id</text>
 
-  <!-- Primary Editorial Name (Sentence/Title Case, strong hierarchy) -->
+  <!-- Primary Editorial Name -->
   <text x="36" y="106" fill="#F4F2ED" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.1">Akmal Manggala Putra</text>
   <text x="37" y="134" fill="#B4B9AE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Software Engineering (TRPL), Universitas Gadjah Mada</text>
 
-  <!-- Calm Bottom Metadata Row (No pills, no status dots, no counters) -->
+  <!-- Calm Bottom Metadata Row (Zero overlap with contours) -->
   <text x="36" y="185" fill="#9DA396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Backend APIs, Geospatial Systems, Computer Vision, Android &amp; Flutter</text>
   <text x="844" y="185" text-anchor="end" fill="#9DA396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.4">Yogyakarta, ID · 7.7956° S, 110.3695° E</text>
 </svg>
