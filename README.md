@@ -67,7 +67,7 @@
 <ul>
   <li>MAGMA API Hackathon 2026: 1st Honorable Mention out of 6 finalists (Badan Geologi, Kementerian ESDM, Tim Akatsuki)</li>
   <li>GEMASTIK XIX 2026: National Finalist, Top 20 in Software Development (Kemdiktisaintek, BINUS University, Team Three Achilles)</li>
-  <li>Huawei HCIA-AI V4.0 Course Certificate (Huawei ICT Academy, Jun 2026, ID <code>ICT20260622008055</code>)</li>
+  <li>Huawei HCIA-AI V4.0 Course: Certificate of Completion (Huawei ICT Academy, Jun 2026, Code <code>ICT20260622008055</code>)</li>
 </ul>
 
 <h3>Stack</h3>
